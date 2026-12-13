@@ -1,0 +1,16 @@
+import java.util.Arrays;
+
+public class Main {
+
+    public static void  main (String[] args) {
+
+
+        int[] arrey1 = new int[] {-3, 5, 0, -9, 15, 4};
+        int[] arrey2 = new int[] {2, 8, 4};
+        int[] arrey3 = new int[9];
+
+        System.arraycopy(arrey1, 0, arrey3, 0, 6);
+        System.arraycopy(arrey2, 0, arrey3, 6, 3);
+
+       System.out.println(Arrays.toString(arrey3));
+        }}
