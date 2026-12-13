@@ -1,0 +1,25 @@
+import java.util.Random;
+
+public class Main
+{
+    public static void main(String[] args) {
+        
+        Random rm = new Random();
+        int [] arrey1 = new int [10];
+        int sum =0;
+        
+        for (int i = 0; i<arrey1.length; i++){
+            arrey1[i]= rm.nextInt(1, 10);
+        } 
+        for (int element: arrey1){
+            sum = sum + element;
+        } 
+         for (int element: arrey1){
+           System.out.print(element + " ");
+        } 
+        System.out.println();
+        System.out.println(sum);
+      
+    }
+        
+    }
