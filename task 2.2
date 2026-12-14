@@ -1,0 +1,29 @@
+import java.util.Arrays;
+import java.util.Random;
+public class Main {
+
+    public static void  main (String[] args) {
+
+        Random rm = new Random();
+
+        int[] arrey1 = new int[10];
+        int belowZero = 0;
+        for (int i = 0; i <= arrey1.length - 1; i++) {
+            arrey1[i] = rm.nextInt(-10,10);
+            if (arrey1[i] < 0) {
+                belowZero = belowZero + 1;
+            }}
+        System.out.println(Arrays.toString(arrey1)); // first cycle
+
+                 int[] arrey2 = new int[belowZero];
+                 int j = 0;
+                 for (int i = 0; i <= arrey1.length - 1; i++) {
+                     if (arrey1[i] < 0){
+                         arrey2[j] = arrey1[i];
+                         j = j + 1;
+                     }
+                 }
+        System.out.println(Arrays.toString(arrey2));
+    }
+
+        }
