@@ -22,19 +22,26 @@ public class Main
         if (lineInput <= array.length && columnInput <= array[0].length && lineInput >0 && columnInput >0){
             if (array[lineInput - 1][columnInput - 1] == 1){
                 sum = sum + 1;
-            } if (lineInput > 1 && array[lineInput-2][columnInput - 1] == 1){ // вверх
+            } if (lineInput > 1 && array[lineInput-2][columnInput - 1] == 1){
                 sum = sum + 1;
-            } if (lineInput < array.length && array[lineInput][columnInput - 1] == 1){  // вниз
+            } if (lineInput < array.length && array[lineInput][columnInput - 1] == 1){
                 sum = sum + 1;
-            } if (columnInput > 1 && array[lineInput-1][columnInput - 2] == 1){ // влево
+            } if (columnInput > 1 && array[lineInput-1][columnInput - 2] == 1){
                 sum = sum + 1;
-            }if (columnInput < array[0].length && array[lineInput-1][columnInput] == 1){ // вправо
+            } if (columnInput < array[0].length && array[lineInput-1][columnInput] == 1){
                 sum = sum + 1;
-            }
+            } if (lineInput > 1 && columnInput > 1 && array[lineInput - 2][columnInput - 2] == 1) {
+                sum = sum + 1;
+            } if (lineInput < array.length && columnInput < array[0].length && array[lineInput][columnInput] == 1) {
+                sum = sum + 1;
+            } if (lineInput > 1 && columnInput < array[0].length && array[lineInput - 2][columnInput] == 1) {
+                sum = sum + 1;
+            } if (lineInput < array.length && columnInput > 1 && array[lineInput][columnInput - 2] == 1) {
+                sum = sum + 1;
+            }  System.out.println(sum);
+
         }else {
             System.out.println("There is no line or column");
         }
-        System.out.println(sum);
-
-
+        
     }}
