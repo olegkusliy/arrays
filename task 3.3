@@ -1,0 +1,40 @@
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the line number");
+        int lineInput = sc.nextInt();
+        System.out.println("Enter the column number");
+        int columnInput = sc.nextInt();
+        int sum = 0;
+
+        int[][] array = new int[][]{
+                {1,0,1,1,1},
+                {1,1,1,0,1},
+                {0,0,0,0,1},
+                {0,0,1,0,1},
+                {0,1,0,1,0}
+        };
+
+        if (lineInput <= array.length && columnInput <= array[0].length && lineInput >0 && columnInput >0){
+            if (array[lineInput - 1][columnInput - 1] == 1){
+                sum = sum + 1;
+            } if (lineInput > 1 && array[lineInput-2][columnInput - 1] == 1){ // вверх
+                sum = sum + 1;
+            } if (lineInput < array.length && array[lineInput][columnInput - 1] == 1){  // вниз
+                sum = sum + 1;
+            } if (columnInput > 1 && array[lineInput-1][columnInput - 2] == 1){ // влево
+                sum = sum + 1;
+            }if (columnInput < array[0].length && array[lineInput-1][columnInput] == 1){ // вправо
+                sum = sum + 1;
+            }
+        }else {
+            System.out.println("There is no line or column");
+        }
+        System.out.println(sum);
+
+
+    }}
