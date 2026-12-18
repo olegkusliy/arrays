@@ -1,0 +1,30 @@
+import java.util.Arrays;
+import java.util.Scanner;
+
+
+public class Main
+{
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the matrix rows quantity");
+        int rowsInput = sc.nextInt();
+        System.out.println("Enter the matrix column quantity");
+        int colunmInput = sc.nextInt();
+
+
+        if (rowsInput > 0 && colunmInput > 0) {
+            int[][] matrix = new int[rowsInput][colunmInput];
+            System.out.println("fill in the matrix");
+            for (int i = 0; i < matrix.length; i++) {
+                for (int j = 0; j < matrix[0].length; j++) {
+                    System.out.println("row " + (i + 1) + " colum " + (j + 1));
+                    int columsNumber = sc.nextInt();
+                    matrix[i][j] = columsNumber;
+                }
+            }
+            System.out.println(Arrays.deepToString(matrix));
+        System.out.println();
+    } else {
+                        System.out.println("You should have atlease one row and one column");}
+            }}
